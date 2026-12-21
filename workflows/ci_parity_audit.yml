@@ -1,0 +1,26 @@
+name: BL05 IEEE-754 Parity & Monte Carlo Audit
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  verify-parity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 & NumPy
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install NumPy
+        run: python -m pip install --upgrade pip numpy
+
+      - name: Run C++17 & Python 27-entry golden parity + 10,000-trial MC audit
+        run: bash ./run_parity.sh --mc
