@@ -1,0 +1,11 @@
+bl05_velocity_audit
+bl05_velocity_audit.exe
+bl05_audit
+bl05_audit.exe
+build/
+__pycache__/
+*.pyc
+*.o
+*.obj
+*.log
+.DS_Store

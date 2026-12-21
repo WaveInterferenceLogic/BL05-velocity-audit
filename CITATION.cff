@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "J-PARC MLF BL05 Velocity-Stratified Neutron Lifetime and Space-Charge Inversion Audit Suite"
+message: "If you use this audit software or golden fixture, please cite it using the metadata below."
+type: software
+version: "3.0.0"
+date-released: "2026-12-20"
+license: MIT
+authors:
+  - family-names: Cameron
+    given-names: Justin L.
+    affiliation: "Wave Interference Logic"
+    email: "justinlcameron@gmail.com"
+    orcid: "https://orcid.org/0009-0006-6335-2400"
