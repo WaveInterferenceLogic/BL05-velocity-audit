@@ -1,5 +1,9 @@
 # J-PARC MLF BL05 Velocity-Stratified Neutron Lifetime & Space-Charge Audit Suite (`v3.0.0`, Rev. 2)
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25469391.svg)](https://doi.org/10.5281/zenodo.25469391)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468667.svg)](https://doi.org/10.5281/zenodo.25468667)
+
+
 Reproducible, zero-dependency ISO C++17 and Python 3.10+ / NumPy verification suite accompanying the *Physical Review C* manuscript and Supplemental Material:
 
 > **Proposed Resolution of the Free Neutron Lifetime Anomaly via Velocity-Stratified In-Beam Spectroscopy and Space-Charge Inversion: High-Fidelity Simulation and Audit Protocol**
